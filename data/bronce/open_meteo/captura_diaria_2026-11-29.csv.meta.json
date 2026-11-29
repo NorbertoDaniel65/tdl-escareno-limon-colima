@@ -1,0 +1,16 @@
+{
+  "archivo": "captura_diaria_2026-11-29.csv",
+  "ruta_relativa": "data/bronce/open_meteo/captura_diaria_2026-11-29.csv",
+  "fuente": "Open-Meteo Forecast & Recent Days API",
+  "url_origen": "https://api.open-meteo.com/v1/forecast",
+  "capturado_en_utc": "2026-11-29T19:48:24.780783+00:00",
+  "user_agent": "TDL-Observatorio-Limon-Colima/1.0 (proyecto academico TecNM Colima; contacto: 23460323@colima.tecnm.mx)",
+  "formato": "csv",
+  "tamano_bytes": 6374,
+  "sha256": "b2f486c38329223fc543e25d1aa46997c60795ed86c70a03c45b3f4572c2176d",
+  "registros": 56,
+  "periodos_temporales": 14,
+  "datos_personales_incluidos": false,
+  "licencia": "CC BY 4.0 (Open-Meteo)",
+  "notas": "Captura diaria automática ejecutada el 2026-11-29 para 4 municipios citrícolas de Colima."
+}
