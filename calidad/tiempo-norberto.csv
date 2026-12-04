@@ -21,3 +21,8 @@ fecha,inicio,fin,interrupcion_min,fase,actividad
 2026-11-26,16:00,18:45,10,codigo,"Implementacion de pipeline/optimizacion_dataset_e3.py (4 hilos + Pandera + Parquet Snappy/ZSTD), pipeline/multivariado_pca_manova_e3.py y pipeline/calidad_sello_e3.py"
 2026-11-27,10:00,12:30,10,revision,"Revision de codigo y cierre de auditoria, autoevaluacion MoProSoft/CMMI, retrospectiva PSP E0-E3, tendencias DataOps/ISO 42001 y Datasheet docs/E3/datasheet.md"
 2026-11-27,13:30,16:00,5,pruebas,"Ejecucion de suite pytest E3 con cobertura >= 85%, verificador pipeline/verificar_e3.py, figuras HD E3 y reporte Entrega_E3_Escareno_Norberto.pdf"
+2026-11-30,16:30,18:30,10,planeacion,"Diseno de estructura narrativa del Pitch de 7 minutos (3 preguntas del cliente), guion de demo en vivo, reporte de inteligencia de 2 paginas y modelo financiero"
+2026-12-01,17:00,19:30,10,diseno,"Construccion de presentacion HTML/PDF del Demo Day, modelo de negocio y sostenibilidad (precios, costos y ROI) y sintesis de hallazgos E1-E3"
+2026-12-02,10:00,12:30,5,codigo,"Ensayo de Demo Day en vivo, produccion del video de portafolio de 2 minutos (Plan B) y generacion de pipeline/resumen_cierre_e4.py y pipeline/generar_pdf_e4.py"
+2026-12-03,16:00,18:45,10,revision,"Redaccion de docs/relatoria-final.md, docs/reporte-final.pdf (molde TecNM), docs/E4/reporte-inteligencia-cliente.pdf, docs/E4/ENTREGA.md y verificacion final E0-E4"
+2026-12-03,19:00,20:30,5,pruebas,"Ejecucion de suite pytest completa (E0-E4), verificadores verificar_e0..e4.py, actualizacion de CI y liberacion del tag e4 en GitHub"

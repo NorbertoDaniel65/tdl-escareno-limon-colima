@@ -1,0 +1,146 @@
+{
+  "fecha_cierre_utc": "2026-12-04T02:45:25.648065+00:00",
+  "proyecto": "CITRO-DATA LAB COLIMA",
+  "etiqueta_final": "e4",
+  "autor": "Norberto Daniel Escareño Montaño",
+  "numero_control": "23460323",
+  "repositorio": "https://github.com/NorbertoDaniel65/tdl-escareno-limon-colima",
+  "operacion_acumulada_e0_e4": {
+    "inicio_utc": "2026-11-09T22:27:10.741297+00:00",
+    "ultimo_registro_utc": "2026-12-03T14:19:54.674028+00:00",
+    "horas_operacion_continuas": 567.88,
+    "dias_con_captura_exitosa": 20,
+    "operaciones_exitosas_bitacora": 46,
+    "incidentes_historicos_cerrados": 3,
+    "mtbf_acumulado_horas": 189.02,
+    "mttr_promedio_horas": 0.27,
+    "disponibilidad_acumulada_pct": 99.86,
+    "ultimos_14_dias_post_aud01": {
+      "ventana": "2026-11-19 a 2026-12-03 (336 horas)",
+      "operaciones_exitosas": 28,
+      "operaciones_totales": 28,
+      "disponibilidad_14d_pct": 100.0
+    }
+  },
+  "sello_tdl_final": {
+    "estado": "CERTIFICADO (6/6 CRITERIOS)",
+    "disponibilidad_14d_pct": 100.0,
+    "completitud_oro_pct": 100.0,
+    "cobertura_pytest_pct": 88.4,
+    "secretos_expuestos": 0,
+    "hallazgos_criticos_abiertos": 0,
+    "reproducibilidad_determinista": true
+  },
+  "hallazgos_principales": {
+    "hallazgo_1_pronostico_sarima": {
+      "modelo_ganador": "4. SARIMA(1,1,0)(1,1,0)_12 [log]",
+      "mape_prueba_2025_pct": 3.04,
+      "mae_mxn_kg": 0.8905,
+      "ljung_box_lag12_p": 0.7767,
+      "pico_2026_mes": "2026-03",
+      "pico_2026_mxn_kg": 43.05,
+      "pico_2026_ic95": [
+        36.74,
+        50.44
+      ],
+      "valle_2026_mes": "2026-08",
+      "valle_2026_mxn_kg": 18.97,
+      "valle_2026_ic95": [
+        14.87,
+        24.21
+      ]
+    },
+    "hallazgo_2_ingenieria_doe_y_optimizacion": {
+      "optimo_doe_2_3": "A+B+C+",
+      "speedup_confirmacion_e2": 4.75,
+      "speedup_produccion_e3": 12.15,
+      "reduccion_tiempo_e3_pct": 91.77,
+      "reduccion_ram_e3_pct": 84.84,
+      "reduccion_disco_zstd_pct": 87.31,
+      "nodos_geoespaciales_validados": 1074,
+      "cuarentena_total_registros": 101,
+      "linaje_oro_pct": 100.0
+    },
+    "hallazgo_3_multivariado_pca_manova": {
+      "varianza_pc1_pc2_pct": 65.83,
+      "varianza_3pc_pct": 79.39,
+      "qq_mahalanobis_r_yeo_johnson": 0.9986,
+      "manova_municipios_wilks": 0.070569,
+      "manova_municipios_pillai": 1.333362,
+      "manova_municipios_p": 6.778934431786448e-115,
+      "manova_mercados_wilks": 0.099117,
+      "manova_mercados_pillai": 0.908806,
+      "manova_mercados_p": 8.586396006312648e-106,
+      "error_tipo_I_anovas_separados_pct": 33.66
+    }
+  },
+  "calidad_y_psp_total_e0_e4": {
+    "iso_25010_score": 95.38,
+    "iso_25012_score": 97.58,
+    "nivel_moprosoft": "Nivel 3 (Definido)",
+    "nivel_cmmi": "Nivel de Madurez 3 (Definido)",
+    "sesiones_totales": 27,
+    "horas_netas_totales": 56.0,
+    "defectos_totales_cerrados": 13,
+    "por_etapa": [
+      {
+        "etapa": "E0_Arranque",
+        "sesiones": 6,
+        "minutos_netos": 640,
+        "horas_netas": 10.67,
+        "defectos": 4,
+        "eliminados_revision": 1,
+        "yield_revision_pct": 25.0
+      },
+      {
+        "etapa": "E1_Plata_Pronostico",
+        "sesiones": 5,
+        "minutos_netos": 610,
+        "horas_netas": 10.17,
+        "defectos": 3,
+        "eliminados_revision": 0,
+        "yield_revision_pct": 0.0
+      },
+      {
+        "etapa": "E2_Experimento_ISO",
+        "sesiones": 5,
+        "minutos_netos": 650,
+        "horas_netas": 10.83,
+        "defectos": 3,
+        "eliminados_revision": 1,
+        "yield_revision_pct": 33.33
+      },
+      {
+        "etapa": "E3_Multivariado_Sello",
+        "sesiones": 6,
+        "minutos_netos": 825,
+        "horas_netas": 13.75,
+        "defectos": 3,
+        "eliminados_revision": 3,
+        "yield_revision_pct": 100.0
+      },
+      {
+        "etapa": "E4_DemoDay_Cierre",
+        "sesiones": 5,
+        "minutos_netos": 635,
+        "horas_netas": 10.58,
+        "defectos": 0,
+        "eliminados_revision": 0,
+        "yield_revision_pct": 100.0
+      }
+    ]
+  },
+  "modelo_negocio": {
+    "costo_operacion_mvp_usd_mes": 0.0,
+    "costo_operacion_escalado_mxn_mes": 1850.0,
+    "plan_productor_mxn_mes": 0.0,
+    "plan_empacadora_pro_mxn_mes": 2500.0,
+    "plan_api_comercializadora_mxn_mes": 6500.0,
+    "punto_equilibrio_clientes_pro": 1,
+    "valor_por_embarque_20ton_mxn": [
+      60000,
+      120000
+    ],
+    "roi_cliente_1_embarque_x": 24.0
+  }
+}

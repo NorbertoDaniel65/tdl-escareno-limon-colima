@@ -643,7 +643,7 @@ html(
       <div class="cd-nav-meta">
         <span class="cd-live"><span class="cd-live-dot"></span>Sello TDL Certificado (6/6) · {res_sello_e3['disponibilidad_14_dias']['disponibilidad_real_14d_pct']}% disp. 14d</span>
         <span class="cd-author">Norberto Escareño · 23460323</span>
-        <a class="cd-link-btn" href="{REPO_URL}" target="_blank">GitHub (E3) ↗</a>
+        <a class="cd-link-btn" href="{REPO_URL}" target="_blank">GitHub (E4) ↗</a>
       </div>
     </div>
     """
