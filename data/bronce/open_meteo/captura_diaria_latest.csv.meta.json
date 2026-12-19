@@ -3,14 +3,14 @@
   "ruta_relativa": "data/bronce/open_meteo/captura_diaria_latest.csv",
   "fuente": "Open-Meteo Forecast & Recent Days API (Latest)",
   "url_origen": "https://api.open-meteo.com/v1/forecast",
-  "capturado_en_utc": "2026-12-18T17:15:13.751759+00:00",
+  "capturado_en_utc": "2026-12-19T16:23:27.156816+00:00",
   "user_agent": "TDL-Observatorio-Limon-Colima/1.0 (proyecto academico TecNM Colima; contacto: 23460323@colima.tecnm.mx)",
   "formato": "csv",
-  "tamano_bytes": 6304,
-  "sha256": "583ddc10586ea78d2b56f7ca2c823d71038c2a6ba00547545fcfb293e5430554",
+  "tamano_bytes": 6313,
+  "sha256": "a54f26edc56acf73c298f9b61ceea3c96f0967d32302e74fc40e9c4d80846d10",
   "registros": 56,
   "periodos_temporales": 14,
   "datos_personales_incluidos": false,
   "licencia": "CC BY 4.0 (Open-Meteo)",
-  "notas": "Espejo latest actualizado el 2026-12-18."
+  "notas": "Espejo latest actualizado el 2026-12-19."
 }
