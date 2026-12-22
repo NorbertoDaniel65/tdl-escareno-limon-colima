@@ -2,6 +2,6 @@
   "dominio": "api.open-meteo.com",
   "robots_url": "https://api.open-meteo.com/robots.txt",
   "http_status": 200,
-  "verificado_utc": "2026-12-21T20:40:54.576706+00:00",
+  "verificado_utc": "2026-12-22T18:37:35.421645+00:00",
   "user_agent": "TDL-Observatorio-Limon-Colima/1.0 (proyecto academico TecNM Colima; contacto: 23460323@colima.tecnm.mx)"
 }
