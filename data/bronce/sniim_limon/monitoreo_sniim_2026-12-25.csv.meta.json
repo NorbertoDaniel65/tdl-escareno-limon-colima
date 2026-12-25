@@ -1,0 +1,16 @@
+{
+  "archivo": "monitoreo_sniim_2026-12-25.csv",
+  "ruta_relativa": "data/bronce/sniim_limon/monitoreo_sniim_2026-12-25.csv",
+  "fuente": "SNIIM - Secretaría de Economía (Monitoreo Ético)",
+  "url_origen": "http://www.economia-sniim.gob.mx/nuevo/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ConsultaFrutasYHortalizas.aspx",
+  "capturado_en_utc": "2026-12-25T18:12:02.185139+00:00",
+  "user_agent": "TDL-Observatorio-Limon-Colima/1.0 (proyecto academico TecNM Colima; contacto: 23460323@colima.tecnm.mx)",
+  "formato": "csv",
+  "tamano_bytes": 5180,
+  "sha256": "e93d942a6ceec155a29bad44e3e55e5c81b7723875183d5df8d0fca30eb5ab79",
+  "registros": 16,
+  "periodos_temporales": 4,
+  "datos_personales_incluidos": false,
+  "licencia": "Datos Abiertos Gobierno de México",
+  "notas": "HTTP 200 OK desde http://www.economia-sniim.gob.mx/nuevo/Consultas/MercadosNacionales/PreciosDeMercado/Agricolas/ConsultaFrutasYHortalizas.aspx (67142 bytes, 498 opciones en formulario)."
+}
